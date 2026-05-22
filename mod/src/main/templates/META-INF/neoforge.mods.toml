@@ -1,6 +1,6 @@
 # neoforge.mods.toml - NeoForge mod metadata file
-# This file tells NeoForge how to load your mod. All ${variable} values are substituted
-# at build time from gradle.properties — change them there, not here.
+# This file tells NeoForge how to load your mod. Values in "dollar-brace" notation are
+# substituted at build time from gradle.properties — change them there, not here.
 # Format: TOML v0.5.0  https://github.com/toml-lang/toml
 # NeoForge docs: https://docs.neoforged.net/
 
