@@ -1,0 +1,74 @@
+# neoforge.mods.toml - NeoForge mod metadata file
+# This file tells NeoForge how to load your mod. All ${variable} values are substituted
+# at build time from gradle.properties — change them there, not here.
+# Format: TOML v0.5.0  https://github.com/toml-lang/toml
+# NeoForge docs: https://docs.neoforged.net/
+
+# The mod loader type. "javafml" is the standard Java mod loader — do not change.
+modLoader="javafml"
+# Minimum loader version required. [4,) means NeoForge 4.x or higher.
+loaderVersion="[4,)"
+# Substituted from gradle.properties → mod_license
+license="${mod_license}"
+
+# TEMPLATE: Uncomment and set your issue tracker URL so players can report bugs.
+#issueTrackerURL="https://github.com/yourname/yourmod/issues"
+
+[[mods]]
+
+# Substituted from gradle.properties → mod_id
+# Must match the MODID constant in your main @Mod class.
+modId="${mod_id}"
+
+# Substituted from gradle.properties → mod_version
+version="${mod_version}"
+
+# Substituted from gradle.properties → mod_name
+displayName="${mod_name}"
+
+# TEMPLATE: Uncomment and set a URL for your mod's homepage (shown in the mod menu).
+#displayURL="https://github.com/yourname/yourmod"
+
+# TEMPLATE: Uncomment and point to a logo PNG in the root of your mod JAR.
+#logoFile="${mod_id}.png"
+
+# TEMPLATE: Replace with your name or organization.
+authors="YourNameHere"
+
+# TEMPLATE: Write a short description of what your mod does (shown in the mod menu).
+description='''
+A NeoForge mod template for Minecraft 1.21.1. Replace this with your mod description.
+'''
+
+# Mixin support — uncomment if you add a mixin configuration file.
+#[[mixins]]
+#config="${mod_id}.mixins.json"
+
+# Access transformer support — uncomment if you add an AT file.
+#[[accessTransformers]]
+#file="META-INF/accesstransformer.cfg"
+
+# NeoForge itself is a required dependency. versionRange is substituted from gradle.properties.
+[[dependencies.${mod_id}]]
+    modId="neoforge"
+    type="required"
+    # reason="Core mod loader"
+    versionRange="[${neo_version},)"
+    ordering="NONE"
+    side="BOTH"
+
+# Minecraft version range — substituted from gradle.properties.
+[[dependencies.${mod_id}]]
+    modId="minecraft"
+    type="required"
+    versionRange="${minecraft_version_range}"
+    ordering="NONE"
+    side="BOTH"
+
+# TEMPLATE: Add additional mod dependencies here following the same pattern.
+# [[dependencies.${mod_id}]]
+#     modId="someothermod"
+#     type="required"
+#     versionRange="[1.0,)"
+#     ordering="NONE"
+#     side="BOTH"

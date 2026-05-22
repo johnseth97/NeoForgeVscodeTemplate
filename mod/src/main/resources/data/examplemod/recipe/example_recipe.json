@@ -1,0 +1,16 @@
+{
+  "_comment": "TEMPLATE: This is a shapeless crafting recipe — ingredients can be placed in any order.",
+  "_comment2": "To make a shaped recipe (like a pickaxe), change the 'type' to 'minecraft:crafting_shaped' and add a 'pattern' + 'key' block.",
+  "_comment3": "NeoForge recipe docs: https://docs.neoforged.net/docs/resources/server/recipes/",
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraft:dirt"
+    }
+  ],
+  "result": {
+    "id": "examplemod:example_item",
+    "count": 1
+  }
+}

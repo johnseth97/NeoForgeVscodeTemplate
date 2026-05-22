@@ -1,0 +1,15 @@
+{
+  // Zed doesn't read .vscode/settings.json. Configure JDTLS here.
+  // If you move the repo, update the file:// URI below.
+  "lsp": {
+    "jdtls": {
+      "settings": {
+        "initialization_options": {
+          "workspaceFolders": [
+            "file:///Users/ejohnson/src/Java/ATM10ServerRelicsMod/mod"
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "_comment": "TEMPLATE: This is a flat 2D item model. 'minecraft:item/generated' is the standard parent for most simple items.",
+  "_comment2": "The texture path is 'examplemod:item/example_item' → assets/examplemod/textures/item/example_item.png",
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "examplemod:item/example_item"
+  }
+}

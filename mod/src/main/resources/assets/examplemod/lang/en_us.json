@@ -1,0 +1,9 @@
+{
+  "_comment": "TEMPLATE: Add a translation entry for every item, block, creative tab, and effect your mod adds.",
+  "_comment2": "Keys follow the pattern: '<type>.<modid>.<registry_name>[.subtranslation]'",
+
+  "itemGroup.examplemod.example_tab": "Example Mod",
+
+  "item.examplemod.example_item": "Example Item",
+  "item.examplemod.example_item.tooltip": "Right-click me!"
+}
